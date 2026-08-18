@@ -37,4 +37,3 @@ if memo_type == 2
         end
     end
 end
-
